@@ -221,12 +221,6 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 - [GitHub](https://github.com) por alojar millones de repositorios con datos
 - [UCI ML Repository](https://archive.ics.uci.edu/ml/) por su histórica colección de datasets
 
-## 📞 Soporte
-
-- 🐛 **Issues**: [GitHub Issues](https://github.com/tu-usuario/data-getter/issues)
-- 📧 **Email**: tu-email@ejemplo.com
-- 📚 **Documentación**: Ver archivos en `/docs/`
-
 ---
 
-**¡Hecho con ❤️ para la comunidad de Data Science!** 🚀📊✨
+**¡Hecho para la comunidad de Data Science!** 📊
