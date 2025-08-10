@@ -1,0 +1,167 @@
+# Data Getter - .gitignore
+
+# ⚠️  INFORMACIÓN SENSIBLE - NO SUBIR A GITHUB
+# ================================================
+
+# Credenciales y tokens
+.kaggle/
+kaggle.json
+config_personal.py
+secrets.py
+credentials.json
+
+# Variables de entorno con tokens
+.env
+.env.local
+.env.production
+
+# Datasets descargados
+datasets/
+*.csv
+*.json
+!requirements.json
+!package.json
+*.parquet
+*.xlsx
+*.tsv
+*.data
+*.arff
+
+# Logs y configuración
+datasets_log.json
+datasets_log.json.backup
+*.log
+
+# Archivos de configuración sensibles
+config_local.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Archivos de backup
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# Kaggle API
+.kaggle/
+
+# GitHub tokens y claves API (por seguridad)
+github_token.txt
+kaggle_credentials.json
+
+# Exports
+*.csv
+example_datasets_export.csv
+
+# Scripts de inicio personalizados
+start_*.sh
+run_*.sh

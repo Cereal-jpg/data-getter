@@ -1,0 +1,25 @@
+# Data Getter - Dependencias del proyecto
+# Instalar con: pip install -r requirements.txt
+
+# Requests para realizar peticiones HTTP
+requests>=2.31.0
+
+# BeautifulSoup para web scraping
+beautifulsoup4>=4.12.0
+
+# Kaggle API oficial
+kaggle>=1.5.16
+
+# PyGithub para interactuar con GitHub API (alternativa, pero usamos requests directamente)
+# PyGithub>=1.59.0
+
+# Lxml parser para BeautifulSoup (más rápido y robusto)
+lxml>=4.9.0
+
+# Urllib3 para manejo avanzado de URLs
+urllib3>=2.0.0
+
+# Dependencias opcionales para formatos específicos
+# pandas>=2.0.0  # Para manipular datasets CSV/JSON
+# numpy>=1.24.0  # Para operaciones numéricas
+# openpyxl>=3.1.0  # Para archivos Excel
